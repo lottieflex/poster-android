@@ -3,6 +3,8 @@
 // assets. A file without a poster shows nothing extra.
 //
 //   LottieFlexAnimation("animation.json", iterations = LottieConstants.IterateForever)
+//
+// LottieFlex — https://lottieflex.com/ · MIT License
 package com.lottieflex.poster
 
 import androidx.compose.foundation.Image
